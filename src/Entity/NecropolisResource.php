@@ -118,7 +118,7 @@ class NecropolisResource extends AbstractEntity
         return $this->deleted;
     }
 
-    public function setDeleter(User $deleter = null)
+    public function setDeleter(?User $deleter = null)
     {
         $this->deleter = $deleter;
     }
